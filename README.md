@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Axel! 👋
 
-<!--
-**axel-bernon/axel-bernon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Freelance Data Manager & Data Analyst based in Lyon, France.
 
-Here are some ideas to get you started:
+With a background in life sciences and nearly 4 years of experience in pharma, biotech and research, I enjoy exploring complex datasets, solving real-world problems and building practical data solutions across different industries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly interested in making data reliable, understandable and useful for decision-making.
+
+## What I work on
+
+- Data Management & Data Quality
+- Data Analysis & Statistics
+- Process Automation
+- Data Visualisation & Business Intelligence
+- Applied Data Science & Bioinformatics
+
+## My toolbox
+
+| Domain | Tools |
+|---|---|
+| Programming | Python, SQL, R |
+| Data Processing | Pandas, NumPy |
+| Business Intelligence | Power BI, Excel |
+| Machine Learning | Scikit-learn |
+| Data Visualisation | Streamlit, Matplotlib, Seaborn |
+| Clinical Data Management | CleanWeb / EDC |
+| Development | Git, GitHub, APIs |
+
+## My background
+
+- Pfizer France — Data Management & Automation
+- PHAXIAM Therapeutics — Data Analysis & Project Coordination
+- Data Scientist Certification — Mines Paris - PSL
+- Life Sciences & Scientific Research
+
+## Let's connect!
+
+I'm always happy to discuss data projects, new challenges and opportunities for collaboration.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/axelbernon/)
